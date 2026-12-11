@@ -11,7 +11,7 @@ const assets = defineCollection({
     schema: z.object({
         name: z.string(),
         type: z.enum(ASSET_TYPES),
-        // "City, Province", shown on the detail page.
+        // "City, Province", shown on asset cards and the detail page.
         location: z.string(),
         status: z.enum(ASSET_STATUSES),
         // Vital infrastructure gets stricter change and test procedures.

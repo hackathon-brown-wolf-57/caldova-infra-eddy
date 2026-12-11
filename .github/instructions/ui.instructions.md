@@ -20,4 +20,4 @@ Add stable `data-testid` attributes to repeated or workflow-critical elements. G
 
 ## Asset examples
 
-Asset cards should communicate name, asset type, status, vital designation, summary, and last inspection date without requiring hover. Location is already shown on asset detail pages; adding it to cards is the workshop warm-up exercise. Fault-report forms should be simple and clear about which fields are required (name, email, category, and description) versus optional.
+Asset cards should communicate name, location, asset type, status, vital designation, summary, and last inspection date without requiring hover. Fault-report forms should be simple and clear about which fields are required (name, email, category, and description) versus optional.
